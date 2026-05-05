@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+button{
+    cursor: pointer;
+}
+body{
+    overflow: hidden;
+}
+.form_wrapper{
+    display: flex;
+    justify-content: center;
+    margin: 10px 0 0 0;
+}
+
+.container{
+    max-width: 1400px;
+    padding: 0 15px;
+    min-height: 100vh;
+    margin: 0 auto;
+    position: relative;
+}
+.line{
+    margin: 15px 0 0 0;
+    min-height: 1px;
+    background-color: black;
+}
+.input{
+    width: 300px;
+    padding: 5px;
+    font-size: 20px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.input_btn{
+    padding: 5px;
+    border: 2px solid black;
+    border-radius: 5px;
+    margin: 0 0 0 5px;
+    font-size: 16px;
+    background-color: #0ece2e;
+    color:white;
+}
+.board{
+    background-image: url('../assets/images/board.jpg');
+    background-size: contain;
+    border:10px solid rgb(175, 129, 129);
+    width: 100%;
+    min-height: 50vh;
+    border-radius: 10px;
+    display: flex;
+    margin: 0 auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 20px;  
+    overflow-Y: scroll;
+}
+.paper{
+    width: 250px;
+    position: relative;
+    height: 250px;
+    word-wrap: break-word;
+    overflow-Y: scroll;
+    background-color: rgb(248, 250, 141);
+    transform: rotate(5deg);
+    margin: 20px;
+}
+.textContent{
+    position: absolute;
+    top: 10px;
+    font-size: 32px;
+    max-width: 200px;
+    left: 20px;
+    transform: rotate(5deg);
+}
+
